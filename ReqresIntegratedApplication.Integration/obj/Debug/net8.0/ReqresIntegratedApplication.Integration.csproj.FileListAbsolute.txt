@@ -1,0 +1,11 @@
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\bin\Debug\net8.0\ReqresIntegratedApplication.Integration.deps.json
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\bin\Debug\net8.0\ReqresIntegratedApplication.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\bin\Debug\net8.0\ReqresIntegratedApplication.Integration.pdb
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.AssemblyInfoInputs.cache
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.AssemblyInfo.cs
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.csproj.CoreCompileInputs.cache
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\refint\ReqresIntegratedApplication.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ReqresIntegratedApplication.Integration.pdb
+C:\Users\Aldrich Jason\OneDrive\Attachments\Gem\ReqresIntegratedApplication.Integration\obj\Debug\net8.0\ref\ReqresIntegratedApplication.Integration.dll

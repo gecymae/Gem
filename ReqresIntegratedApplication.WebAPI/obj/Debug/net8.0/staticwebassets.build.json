@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "dDxTITZcWhcWN7dt1qlzG7aknPlijp02odI4TeLjNHE=",
+  "Source": "ReqresIntegratedApplication.WebAPI",
+  "BasePath": "_content/ReqresIntegratedApplication.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
