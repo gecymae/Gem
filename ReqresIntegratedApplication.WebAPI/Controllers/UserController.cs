@@ -14,6 +14,7 @@ namespace ReqresIntegratedApplication.WebAPI.Controllers
         {
             _httpClient = httpClient;
         }
+        [HttpPut]
         public async Task<IActionResult> PutUser()
         {
             string baseUrl = "https://reqres.in/api/users";
